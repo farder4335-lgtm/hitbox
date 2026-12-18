@@ -53,7 +53,7 @@ public class CameraTweaksClient implements ClientModInitializer {
 			return;
 		}
 		String state = CameraConfig.isEnabled() ? "ON" : "OFF";
-		client.gui.setOverlayMessage(
+		client.gui.hud.setOverlayMessage(
 				Component.literal("Camera Bobbing: " + state + " (" + String.format("%.1f", CameraConfig.strength()) + ")"),
 				false);
 	}
