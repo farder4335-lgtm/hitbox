@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "cameratweaks",
+	"version": "${version}",
+	"name": "Camera Tweaks",
+	"description": "Small camera quality-of-life tweaks.",
+	"authors": [
+		"farder4335-lgtm"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.cameratweaks.CameraTweaksClient"
+		]
+	},
+	"mixins": [
+		"cameratweaks.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
